@@ -24082,10 +24082,10 @@
         {
           "task_id": "L1.transport_object",
           "task_family": "transport_object",
-          "available_count": 19648,
+          "available_count": 21360,
           "target_counts_by_arm": {
             "all": {
-              "Pipette005": 264,
+              "Pipette005": 478,
               "Opener": 128,
               "tube1_5ml_1_5ml_tube_storage_48_001": 136,
               "tube15ml_workshop_15ml_x_5_001": 136,
@@ -24093,13 +24093,13 @@
               "tube1_5ml_microtube_mixer_base_002": 136,
               "tube1_5ml_block_thermostatic_bath_002": 136,
               "tube1_5ml_block_thermostatic_bath2_002": 136,
-              "Pipette001": 264,
-              "Pipette002": 264,
-              "Pipette003": 264,
-              "Pipette004": 264,
-              "Pipette006": 264,
-              "Pipette007": 264,
-              "Pipette008": 264,
+              "Pipette001": 478,
+              "Pipette002": 478,
+              "Pipette003": 478,
+              "Pipette004": 478,
+              "Pipette006": 478,
+              "Pipette007": 478,
+              "Pipette008": 478,
               "tube15ml_storage_15ml_6_001": 136,
               "tube15ml_storage_15ml_6_002": 136,
               "tube15ml_storage_15ml_6_003": 136,
@@ -24224,7 +24224,7 @@
               "tube50ml_workshop_50ml_3_003": 136
             },
             "single": {
-              "Pipette005": 264,
+              "Pipette005": 478,
               "Opener": 128,
               "tube1_5ml_1_5ml_tube_storage_48_001": 136,
               "tube15ml_workshop_15ml_x_5_001": 136,
@@ -24232,13 +24232,13 @@
               "tube1_5ml_microtube_mixer_base_002": 136,
               "tube1_5ml_block_thermostatic_bath_002": 136,
               "tube1_5ml_block_thermostatic_bath2_002": 136,
-              "Pipette001": 264,
-              "Pipette002": 264,
-              "Pipette003": 264,
-              "Pipette004": 264,
-              "Pipette006": 264,
-              "Pipette007": 264,
-              "Pipette008": 264,
+              "Pipette001": 478,
+              "Pipette002": 478,
+              "Pipette003": 478,
+              "Pipette004": 478,
+              "Pipette006": 478,
+              "Pipette007": 478,
+              "Pipette008": 478,
               "tube15ml_storage_15ml_6_001": 136,
               "tube15ml_storage_15ml_6_002": 136,
               "tube15ml_storage_15ml_6_003": 136,
@@ -24685,7 +24685,7 @@
             {
               "target_instance": "Opener",
               "target_label": "Opener_to_tube1_5ml_1_5ml_tube_storage_48_001",
-              "instance_id": "L10506529",
+              "instance_id": "L10505505",
               "destination_standby_point": "tube1_5ml_1_5ml_tube_storage_48_001",
               "robot": "MaholoRight",
               "active_arm": "right",
@@ -25307,7 +25307,7 @@
             {
               "target_instance": "tube1_5ml_1_5ml_tube_storage_48_001",
               "target_label": "tube1_5ml_1_5ml_tube_storage_48_001_to_tube1_5ml_microtube_mixer_base_002::slot",
-              "instance_id": "L10508866",
+              "instance_id": "L10507842",
               "destination_standby_point": "tube1_5ml_microtube_mixer_base_002::slot",
               "robot": "MaholoLeft",
               "active_arm": "left",
@@ -25618,7 +25618,7 @@
             {
               "target_instance": "tube1_5ml_1_5ml_tube_storage_48_001",
               "target_label": "tube1_5ml_1_5ml_tube_storage_48_001_to_tube1_5ml_block_thermostatic_bath_002::slot",
-              "instance_id": "L10507810",
+              "instance_id": "L10506786",
               "destination_standby_point": "tube1_5ml_block_thermostatic_bath_002::slot",
               "robot": "MaholoLeft",
               "active_arm": "left",
@@ -25941,7 +25941,7 @@
             {
               "target_instance": "tube1_5ml_1_5ml_tube_storage_48_001",
               "target_label": "tube1_5ml_1_5ml_tube_storage_48_001_to_tube1_5ml_block_thermostatic_bath2_002::slot",
-              "instance_id": "L10508338",
+              "instance_id": "L10507314",
               "destination_standby_point": "tube1_5ml_block_thermostatic_bath2_002::slot",
               "robot": "MaholoLeft",
               "active_arm": "left",
@@ -35610,6 +35610,2478 @@
                 {
                   "name": "source_prompt",
                   "value": "robosuite/environments/manipulation/maholo_benchmark_catalog.py"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "task_id": "L1.attach",
+          "task_family": "attach",
+          "available_count": 2736,
+          "target_counts_by_arm": {
+            "all": {
+              "Pipette001": 342,
+              "Pipette002": 342,
+              "Pipette003": 342,
+              "Pipette004": 342,
+              "Pipette005": 342,
+              "Pipette006": 342,
+              "Pipette007": 342,
+              "Pipette008": 342
+            },
+            "single": {
+              "Pipette001": 342,
+              "Pipette002": 342,
+              "Pipette003": 342,
+              "Pipette004": 342,
+              "Pipette005": 342,
+              "Pipette006": 342,
+              "Pipette007": 342,
+              "Pipette008": 342
+            },
+            "both": {}
+          },
+          "maturity": "planned",
+          "status": "planned",
+          "subtasks": [
+            {
+              "target_instance": "Pipette001",
+              "target_label": "Pipette001_to_tip_rack_1000ul::A01",
+              "instance_id": "L11100001",
+              "destination_standby_point": "tip_rack_1000ul::A01",
+              "robot": "MaholoLeft",
+              "active_arm": "left",
+              "controller": "OSC_POSE / JOINT_POSITION (skill-dependent)",
+              "success": false,
+              "status": "planned",
+              "maturity": "planned",
+              "rules_skill_sequence": [
+                {
+                  "skill": "rotate_torso",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "torso_rotation_arm",
+                  "parameters": [
+                    "arm",
+                    "facing_angle_deg"
+                  ],
+                  "arguments": {
+                    "arm": "A1 controller",
+                    "facing_angle_deg": "{instance_heading_deg}"
+                  },
+                  "aim_phase": "move",
+                  "aim_target_ref": "standby",
+                  "arm": "A1 controller",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "move",
+                  "target_ref": "standby",
+                  "target": "standby",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "standby"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "move_linear",
+                  "target_ref": "operate",
+                  "target": "operate",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "operate"
+                  },
+                  "arm": "physical-left",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "close_gripper",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "height": "height"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_upright",
+                  "target_ref": "destination",
+                  "target": "destination",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "destination"
+                  },
+                  "arm": "physical-left",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_down",
+                  "target_ref": "target",
+                  "target": "target",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "target"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "height": "height"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                }
+              ],
+              "finish_signal": "finish",
+              "prompt": "Grasp Pipette001, carry it upright to tip_rack_1000ul::A01, press it onto the tip, and lift it clear with the tip attached.",
+              "prompt_zh": "抓取 Pipette001，直立搬运至 tip_rack_1000ul::A01，下压安装吸头，而后提起并保持吸头锁定。",
+              "prompt_ja": "Pipette001を把持し、直立姿勢でtip_rack_1000ul::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。",
+              "detailed_prompt": "**Goal** Grasp Pipette001, carry it upright to tip_rack_1000ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Steps** Grasp Pipette001, carry it upright to tip_rack_1000ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Initial state** The episode starts at HOME. Approach and grasp are part of this instance route. The reset source is Pipette001 in Pipette001::slot.\n**Execution** Grasp Pipette001, carry it upright to tip_rack_1000ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Completion and boundary** Use the registered target or interaction pose, grasp profile, joint target, and tolerance; finish only when the declared contact and pose conditions are satisfied.",
+              "detailed_prompt_zh": "**目标** 登记并确认 Pipette001 的协议阶段与最终状态。\n**步骤** 抓取 Pipette001，直立搬运至 tip_rack_1000ul::A01，下压安装吸头，而后提起并保持吸头锁定。\n**初始状态** 任务从 HOME 开始；接近与抓取计入本实例流程；源对象 Pipette001 位于 Pipette001::slot。\n**执行** 抓取 Pipette001，直立搬运至 tip_rack_1000ul::A01，下压安装吸头，而后提起并保持吸头锁定。\n**完成与边界** 使用已登记的操作点或交互位、抓取姿态、关节目标和容差；仅在声明的接触与位姿条件满足后结束。",
+              "detailed_prompt_ja": "**目的** Pipette001のプロトコル段階と最終状態を登録・確認します。\n**手順** Pipette001を把持し、直立姿勢でtip_rack_1000ul::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。\n**開始状態** エピソードはHOMEから開始；接近と把持をこのインスタンスの経路に含める；送出元Pipette001はPipette001::slotに配置済み。\n**実行** 下位レベルの実行結果を登録し、各段階の事実、サンプル識別子、位置、終了条件を順番に確認します。\n**完了条件と境界** 登録済みの操作点または接触点、把持姿勢、関節目標、許容差を使用し、宣言された接触・姿勢条件を満たした時だけ完了とします。",
+              "parameters": [
+                {
+                  "name": "benchmark_instance_key",
+                  "value": "Pipette001_to_tip_rack_1000ul::A01"
+                },
+                {
+                  "name": "level",
+                  "value": "L1"
+                },
+                {
+                  "name": "task_id",
+                  "value": "L1.attach"
+                },
+                {
+                  "name": "reset.episode_start",
+                  "value": "HOME"
+                },
+                {
+                  "name": "reset.approach_and_grasp_counted",
+                  "value": "true"
+                },
+                {
+                  "name": "reset.source_object_id",
+                  "value": "Pipette001"
+                },
+                {
+                  "name": "reset.source_slot_id",
+                  "value": "Pipette001::slot"
+                },
+                {
+                  "name": "instance.target_instance",
+                  "value": "Pipette001"
+                },
+                {
+                  "name": "instance.arm",
+                  "value": "left"
+                },
+                {
+                  "name": "instance.source_slot",
+                  "value": "Pipette001::slot"
+                },
+                {
+                  "name": "instance.target_tip_slot",
+                  "value": "tip_rack_1000ul::A01"
+                },
+                {
+                  "name": "instance.destination_instance",
+                  "value": "tip_rack_1000ul::A01"
+                },
+                {
+                  "name": "route_stage_count",
+                  "value": "14"
+                },
+                {
+                  "name": "route_stages",
+                  "value": "rotate_torso(A1 controller, {instance_heading_deg}) → move(physical-left, standby) → wait(physical-left) → move_linear(physical-left, operate) → wait(physical-left) → close_gripper(physical-left) → keep(physical-left) → carry_up(physical-left, height) → keep(physical-left) → carry_upright(physical-left, destination) → wait(physical-left) → carry_down(physical-left, target) → wait(physical-left) → carry_up(physical-left, height)"
+                },
+                {
+                  "name": "draft_status",
+                  "value": "draft_route_only"
+                },
+                {
+                  "name": "physical_validation",
+                  "value": "not_performed"
+                }
+              ]
+            },
+            {
+              "target_instance": "Pipette001",
+              "target_label": "Pipette001_to_tip_rack_200ul::A01",
+              "instance_id": "L11100097",
+              "destination_standby_point": "tip_rack_200ul::A01",
+              "robot": "MaholoLeft",
+              "active_arm": "left",
+              "controller": "OSC_POSE / JOINT_POSITION (skill-dependent)",
+              "success": false,
+              "status": "planned",
+              "maturity": "planned",
+              "rules_skill_sequence": [
+                {
+                  "skill": "rotate_torso",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "torso_rotation_arm",
+                  "parameters": [
+                    "arm",
+                    "facing_angle_deg"
+                  ],
+                  "arguments": {
+                    "arm": "A1 controller",
+                    "facing_angle_deg": "{instance_heading_deg}"
+                  },
+                  "aim_phase": "move",
+                  "aim_target_ref": "standby",
+                  "arm": "A1 controller",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "move",
+                  "target_ref": "standby",
+                  "target": "standby",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "standby"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "move_linear",
+                  "target_ref": "operate",
+                  "target": "operate",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "operate"
+                  },
+                  "arm": "physical-left",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "close_gripper",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "height": "height"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_upright",
+                  "target_ref": "destination",
+                  "target": "destination",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "destination"
+                  },
+                  "arm": "physical-left",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_down",
+                  "target_ref": "target",
+                  "target": "target",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "target"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "height": "height"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                }
+              ],
+              "finish_signal": "finish",
+              "prompt": "Grasp Pipette001, carry it upright to tip_rack_200ul::A01, press it onto the tip, and lift it clear with the tip attached.",
+              "prompt_zh": "抓取 Pipette001，直立搬运至 tip_rack_200ul::A01，下压安装吸头，而后提起并保持吸头锁定。",
+              "prompt_ja": "Pipette001を把持し、直立姿勢でtip_rack_200ul::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。",
+              "detailed_prompt": "**Goal** Grasp Pipette001, carry it upright to tip_rack_200ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Steps** Grasp Pipette001, carry it upright to tip_rack_200ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Initial state** The episode starts at HOME. Approach and grasp are part of this instance route. The reset source is Pipette001 in Pipette001::slot.\n**Execution** Grasp Pipette001, carry it upright to tip_rack_200ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Completion and boundary** Use the registered target or interaction pose, grasp profile, joint target, and tolerance; finish only when the declared contact and pose conditions are satisfied.",
+              "detailed_prompt_zh": "**目标** 登记并确认 Pipette001 的协议阶段与最终状态。\n**步骤** 抓取 Pipette001，直立搬运至 tip_rack_200ul::A01，下压安装吸头，而后提起并保持吸头锁定。\n**初始状态** 任务从 HOME 开始；接近与抓取计入本实例流程；源对象 Pipette001 位于 Pipette001::slot。\n**执行** 抓取 Pipette001，直立搬运至 tip_rack_200ul::A01，下压安装吸头，而后提起并保持吸头锁定。\n**完成与边界** 使用已登记的操作点或交互位、抓取姿态、关节目标和容差；仅在声明的接触与位姿条件满足后结束。",
+              "detailed_prompt_ja": "**目的** Pipette001のプロトコル段階と最終状態を登録・確認します。\n**手順** Pipette001を把持し、直立姿勢でtip_rack_200ul::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。\n**開始状態** エピソードはHOMEから開始；接近と把持をこのインスタンスの経路に含める；送出元Pipette001はPipette001::slotに配置済み。\n**実行** 下位レベルの実行結果を登録し、各段階の事実、サンプル識別子、位置、終了条件を順番に確認します。\n**完了条件と境界** 登録済みの操作点または接触点、把持姿勢、関節目標、許容差を使用し、宣言された接触・姿勢条件を満たした時だけ完了とします。",
+              "parameters": [
+                {
+                  "name": "benchmark_instance_key",
+                  "value": "Pipette001_to_tip_rack_200ul::A01"
+                },
+                {
+                  "name": "level",
+                  "value": "L1"
+                },
+                {
+                  "name": "task_id",
+                  "value": "L1.attach"
+                },
+                {
+                  "name": "reset.episode_start",
+                  "value": "HOME"
+                },
+                {
+                  "name": "reset.approach_and_grasp_counted",
+                  "value": "true"
+                },
+                {
+                  "name": "reset.source_object_id",
+                  "value": "Pipette001"
+                },
+                {
+                  "name": "reset.source_slot_id",
+                  "value": "Pipette001::slot"
+                },
+                {
+                  "name": "instance.target_instance",
+                  "value": "Pipette001"
+                },
+                {
+                  "name": "instance.arm",
+                  "value": "left"
+                },
+                {
+                  "name": "instance.source_slot",
+                  "value": "Pipette001::slot"
+                },
+                {
+                  "name": "instance.target_tip_slot",
+                  "value": "tip_rack_200ul::A01"
+                },
+                {
+                  "name": "instance.destination_instance",
+                  "value": "tip_rack_200ul::A01"
+                },
+                {
+                  "name": "route_stage_count",
+                  "value": "14"
+                },
+                {
+                  "name": "route_stages",
+                  "value": "rotate_torso(A1 controller, {instance_heading_deg}) → move(physical-left, standby) → wait(physical-left) → move_linear(physical-left, operate) → wait(physical-left) → close_gripper(physical-left) → keep(physical-left) → carry_up(physical-left, height) → keep(physical-left) → carry_upright(physical-left, destination) → wait(physical-left) → carry_down(physical-left, target) → wait(physical-left) → carry_up(physical-left, height)"
+                },
+                {
+                  "name": "draft_status",
+                  "value": "draft_route_only"
+                },
+                {
+                  "name": "physical_validation",
+                  "value": "not_performed"
+                }
+              ]
+            },
+            {
+              "target_instance": "Pipette001",
+              "target_label": "Pipette001_to_tip_box_200ul::A01",
+              "instance_id": "L11100193",
+              "destination_standby_point": "tip_box_200ul::A01",
+              "robot": "MaholoLeft",
+              "active_arm": "left",
+              "controller": "OSC_POSE / JOINT_POSITION (skill-dependent)",
+              "success": false,
+              "status": "planned",
+              "maturity": "planned",
+              "rules_skill_sequence": [
+                {
+                  "skill": "rotate_torso",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "torso_rotation_arm",
+                  "parameters": [
+                    "arm",
+                    "facing_angle_deg"
+                  ],
+                  "arguments": {
+                    "arm": "A1 controller",
+                    "facing_angle_deg": "{instance_heading_deg}"
+                  },
+                  "aim_phase": "move",
+                  "aim_target_ref": "standby",
+                  "arm": "A1 controller",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "move",
+                  "target_ref": "standby",
+                  "target": "standby",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "standby"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "move_linear",
+                  "target_ref": "operate",
+                  "target": "operate",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "operate"
+                  },
+                  "arm": "physical-left",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "close_gripper",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "height": "height"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_upright",
+                  "target_ref": "destination",
+                  "target": "destination",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "destination"
+                  },
+                  "arm": "physical-left",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_down",
+                  "target_ref": "target",
+                  "target": "target",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "target"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "height": "height"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                }
+              ],
+              "finish_signal": "finish",
+              "prompt": "Grasp Pipette001, carry it upright to tip_box_200ul::A01, press it onto the tip, and lift it clear with the tip attached.",
+              "prompt_zh": "抓取 Pipette001，直立搬运至 tip_box_200ul::A01，下压安装吸头，而后提起并保持吸头锁定。",
+              "prompt_ja": "Pipette001を把持し、直立姿勢でtip_box_200ul::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。",
+              "detailed_prompt": "**Goal** Grasp Pipette001, carry it upright to tip_box_200ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Steps** Grasp Pipette001, carry it upright to tip_box_200ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Initial state** The episode starts at HOME. Approach and grasp are part of this instance route. The reset source is Pipette001 in Pipette001::slot.\n**Execution** Grasp Pipette001, carry it upright to tip_box_200ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Completion and boundary** Use the registered target or interaction pose, grasp profile, joint target, and tolerance; finish only when the declared contact and pose conditions are satisfied.",
+              "detailed_prompt_zh": "**目标** 登记并确认 Pipette001 的协议阶段与最终状态。\n**步骤** 抓取 Pipette001，直立搬运至 tip_box_200ul::A01，下压安装吸头，而后提起并保持吸头锁定。\n**初始状态** 任务从 HOME 开始；接近与抓取计入本实例流程；源对象 Pipette001 位于 Pipette001::slot。\n**执行** 抓取 Pipette001，直立搬运至 tip_box_200ul::A01，下压安装吸头，而后提起并保持吸头锁定。\n**完成与边界** 使用已登记的操作点或交互位、抓取姿态、关节目标和容差；仅在声明的接触与位姿条件满足后结束。",
+              "detailed_prompt_ja": "**目的** Pipette001のプロトコル段階と最終状態を登録・確認します。\n**手順** Pipette001を把持し、直立姿勢でtip_box_200ul::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。\n**開始状態** エピソードはHOMEから開始；接近と把持をこのインスタンスの経路に含める；送出元Pipette001はPipette001::slotに配置済み。\n**実行** 下位レベルの実行結果を登録し、各段階の事実、サンプル識別子、位置、終了条件を順番に確認します。\n**完了条件と境界** 登録済みの操作点または接触点、把持姿勢、関節目標、許容差を使用し、宣言された接触・姿勢条件を満たした時だけ完了とします。",
+              "parameters": [
+                {
+                  "name": "benchmark_instance_key",
+                  "value": "Pipette001_to_tip_box_200ul::A01"
+                },
+                {
+                  "name": "level",
+                  "value": "L1"
+                },
+                {
+                  "name": "task_id",
+                  "value": "L1.attach"
+                },
+                {
+                  "name": "reset.episode_start",
+                  "value": "HOME"
+                },
+                {
+                  "name": "reset.approach_and_grasp_counted",
+                  "value": "true"
+                },
+                {
+                  "name": "reset.source_object_id",
+                  "value": "Pipette001"
+                },
+                {
+                  "name": "reset.source_slot_id",
+                  "value": "Pipette001::slot"
+                },
+                {
+                  "name": "instance.target_instance",
+                  "value": "Pipette001"
+                },
+                {
+                  "name": "instance.arm",
+                  "value": "left"
+                },
+                {
+                  "name": "instance.source_slot",
+                  "value": "Pipette001::slot"
+                },
+                {
+                  "name": "instance.target_tip_slot",
+                  "value": "tip_box_200ul::A01"
+                },
+                {
+                  "name": "instance.destination_instance",
+                  "value": "tip_box_200ul::A01"
+                },
+                {
+                  "name": "route_stage_count",
+                  "value": "14"
+                },
+                {
+                  "name": "route_stages",
+                  "value": "rotate_torso(A1 controller, {instance_heading_deg}) → move(physical-left, standby) → wait(physical-left) → move_linear(physical-left, operate) → wait(physical-left) → close_gripper(physical-left) → keep(physical-left) → carry_up(physical-left, height) → keep(physical-left) → carry_upright(physical-left, destination) → wait(physical-left) → carry_down(physical-left, target) → wait(physical-left) → carry_up(physical-left, height)"
+                },
+                {
+                  "name": "draft_status",
+                  "value": "draft_route_only"
+                },
+                {
+                  "name": "physical_validation",
+                  "value": "not_performed"
+                }
+              ]
+            },
+            {
+              "target_instance": "Pipette001",
+              "target_label": "Pipette001_to_tip_box_5ml::A01",
+              "instance_id": "L11100289",
+              "destination_standby_point": "tip_box_5ml::A01",
+              "robot": "MaholoLeft",
+              "active_arm": "left",
+              "controller": "OSC_POSE / JOINT_POSITION (skill-dependent)",
+              "success": false,
+              "status": "planned",
+              "maturity": "planned",
+              "rules_skill_sequence": [
+                {
+                  "skill": "rotate_torso",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "torso_rotation_arm",
+                  "parameters": [
+                    "arm",
+                    "facing_angle_deg"
+                  ],
+                  "arguments": {
+                    "arm": "A1 controller",
+                    "facing_angle_deg": "{instance_heading_deg}"
+                  },
+                  "aim_phase": "move",
+                  "aim_target_ref": "standby",
+                  "arm": "A1 controller",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "move",
+                  "target_ref": "standby",
+                  "target": "standby",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "standby"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "move_linear",
+                  "target_ref": "operate",
+                  "target": "operate",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "operate"
+                  },
+                  "arm": "physical-left",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "close_gripper",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "height": "height"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_upright",
+                  "target_ref": "destination",
+                  "target": "destination",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "destination"
+                  },
+                  "arm": "physical-left",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_down",
+                  "target_ref": "target",
+                  "target": "target",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "target": "target"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-left",
+                    "height": "height"
+                  },
+                  "arm": "physical-left",
+                  "controller": "OSC_POSE"
+                }
+              ],
+              "finish_signal": "finish",
+              "prompt": "Grasp Pipette001, carry it upright to tip_box_5ml::A01, press it onto the tip, and lift it clear with the tip attached.",
+              "prompt_zh": "抓取 Pipette001，直立搬运至 tip_box_5ml::A01，下压安装吸头，而后提起并保持吸头锁定。",
+              "prompt_ja": "Pipette001を把持し、直立姿勢でtip_box_5ml::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。",
+              "detailed_prompt": "**Goal** Grasp Pipette001, carry it upright to tip_box_5ml::A01, press it onto the tip, and lift it clear with the tip attached.\n**Steps** Grasp Pipette001, carry it upright to tip_box_5ml::A01, press it onto the tip, and lift it clear with the tip attached.\n**Initial state** The episode starts at HOME. Approach and grasp are part of this instance route. The reset source is Pipette001 in Pipette001::slot.\n**Execution** Grasp Pipette001, carry it upright to tip_box_5ml::A01, press it onto the tip, and lift it clear with the tip attached.\n**Completion and boundary** Use the registered target or interaction pose, grasp profile, joint target, and tolerance; finish only when the declared contact and pose conditions are satisfied.",
+              "detailed_prompt_zh": "**目标** 登记并确认 Pipette001 的协议阶段与最终状态。\n**步骤** 抓取 Pipette001，直立搬运至 tip_box_5ml::A01，下压安装吸头，而后提起并保持吸头锁定。\n**初始状态** 任务从 HOME 开始；接近与抓取计入本实例流程；源对象 Pipette001 位于 Pipette001::slot。\n**执行** 抓取 Pipette001，直立搬运至 tip_box_5ml::A01，下压安装吸头，而后提起并保持吸头锁定。\n**完成与边界** 使用已登记的操作点或交互位、抓取姿态、关节目标和容差；仅在声明的接触与位姿条件满足后结束。",
+              "detailed_prompt_ja": "**目的** Pipette001のプロトコル段階と最終状態を登録・確認します。\n**手順** Pipette001を把持し、直立姿勢でtip_box_5ml::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。\n**開始状態** エピソードはHOMEから開始；接近と把持をこのインスタンスの経路に含める；送出元Pipette001はPipette001::slotに配置済み。\n**実行** 下位レベルの実行結果を登録し、各段階の事実、サンプル識別子、位置、終了条件を順番に確認します。\n**完了条件と境界** 登録済みの操作点または接触点、把持姿勢、関節目標、許容差を使用し、宣言された接触・姿勢条件を満たした時だけ完了とします。",
+              "parameters": [
+                {
+                  "name": "benchmark_instance_key",
+                  "value": "Pipette001_to_tip_box_5ml::A01"
+                },
+                {
+                  "name": "level",
+                  "value": "L1"
+                },
+                {
+                  "name": "task_id",
+                  "value": "L1.attach"
+                },
+                {
+                  "name": "reset.episode_start",
+                  "value": "HOME"
+                },
+                {
+                  "name": "reset.approach_and_grasp_counted",
+                  "value": "true"
+                },
+                {
+                  "name": "reset.source_object_id",
+                  "value": "Pipette001"
+                },
+                {
+                  "name": "reset.source_slot_id",
+                  "value": "Pipette001::slot"
+                },
+                {
+                  "name": "instance.target_instance",
+                  "value": "Pipette001"
+                },
+                {
+                  "name": "instance.arm",
+                  "value": "left"
+                },
+                {
+                  "name": "instance.source_slot",
+                  "value": "Pipette001::slot"
+                },
+                {
+                  "name": "instance.target_tip_slot",
+                  "value": "tip_box_5ml::A01"
+                },
+                {
+                  "name": "instance.destination_instance",
+                  "value": "tip_box_5ml::A01"
+                },
+                {
+                  "name": "route_stage_count",
+                  "value": "14"
+                },
+                {
+                  "name": "route_stages",
+                  "value": "rotate_torso(A1 controller, {instance_heading_deg}) → move(physical-left, standby) → wait(physical-left) → move_linear(physical-left, operate) → wait(physical-left) → close_gripper(physical-left) → keep(physical-left) → carry_up(physical-left, height) → keep(physical-left) → carry_upright(physical-left, destination) → wait(physical-left) → carry_down(physical-left, target) → wait(physical-left) → carry_up(physical-left, height)"
+                },
+                {
+                  "name": "draft_status",
+                  "value": "draft_route_only"
+                },
+                {
+                  "name": "physical_validation",
+                  "value": "not_performed"
+                }
+              ]
+            },
+            {
+              "target_instance": "Pipette004",
+              "target_label": "Pipette004_to_tip_rack_1000ul::A01",
+              "instance_id": "L11101027",
+              "destination_standby_point": "tip_rack_1000ul::A01",
+              "robot": "MaholoRight",
+              "active_arm": "right",
+              "controller": "OSC_POSE / JOINT_POSITION (skill-dependent)",
+              "success": false,
+              "status": "planned",
+              "maturity": "planned",
+              "rules_skill_sequence": [
+                {
+                  "skill": "rotate_torso",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "torso_rotation_arm",
+                  "parameters": [
+                    "arm",
+                    "facing_angle_deg"
+                  ],
+                  "arguments": {
+                    "arm": "A1 controller",
+                    "facing_angle_deg": "{instance_heading_deg}"
+                  },
+                  "aim_phase": "move",
+                  "aim_target_ref": "standby",
+                  "arm": "A1 controller",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "move",
+                  "target_ref": "standby",
+                  "target": "standby",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "standby"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "move_linear",
+                  "target_ref": "operate",
+                  "target": "operate",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "operate"
+                  },
+                  "arm": "physical-right",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "close_gripper",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "height": "height"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_upright",
+                  "target_ref": "destination",
+                  "target": "destination",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "destination"
+                  },
+                  "arm": "physical-right",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_down",
+                  "target_ref": "target",
+                  "target": "target",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "target"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "height": "height"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                }
+              ],
+              "finish_signal": "finish",
+              "prompt": "Grasp Pipette004, carry it upright to tip_rack_1000ul::A01, press it onto the tip, and lift it clear with the tip attached.",
+              "prompt_zh": "抓取 Pipette004，直立搬运至 tip_rack_1000ul::A01，下压安装吸头，而后提起并保持吸头锁定。",
+              "prompt_ja": "Pipette004を把持し、直立姿勢でtip_rack_1000ul::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。",
+              "detailed_prompt": "**Goal** Grasp Pipette004, carry it upright to tip_rack_1000ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Steps** Grasp Pipette004, carry it upright to tip_rack_1000ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Initial state** The episode starts at HOME. Approach and grasp are part of this instance route. The reset source is Pipette004 in Pipette004::slot.\n**Execution** Grasp Pipette004, carry it upright to tip_rack_1000ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Completion and boundary** Use the registered target or interaction pose, grasp profile, joint target, and tolerance; finish only when the declared contact and pose conditions are satisfied.",
+              "detailed_prompt_zh": "**目标** 登记并确认 Pipette004 的协议阶段与最终状态。\n**步骤** 抓取 Pipette004，直立搬运至 tip_rack_1000ul::A01，下压安装吸头，而后提起并保持吸头锁定。\n**初始状态** 任务从 HOME 开始；接近与抓取计入本实例流程；源对象 Pipette004 位于 Pipette004::slot。\n**执行** 抓取 Pipette004，直立搬运至 tip_rack_1000ul::A01，下压安装吸头，而后提起并保持吸头锁定。\n**完成与边界** 使用已登记的操作点或交互位、抓取姿态、关节目标和容差；仅在声明的接触与位姿条件满足后结束。",
+              "detailed_prompt_ja": "**目的** Pipette004のプロトコル段階と最終状態を登録・確認します。\n**手順** Pipette004を把持し、直立姿勢でtip_rack_1000ul::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。\n**開始状態** エピソードはHOMEから開始；接近と把持をこのインスタンスの経路に含める；送出元Pipette004はPipette004::slotに配置済み。\n**実行** 下位レベルの実行結果を登録し、各段階の事実、サンプル識別子、位置、終了条件を順番に確認します。\n**完了条件と境界** 登録済みの操作点または接触点、把持姿勢、関節目標、許容差を使用し、宣言された接触・姿勢条件を満たした時だけ完了とします。",
+              "parameters": [
+                {
+                  "name": "benchmark_instance_key",
+                  "value": "Pipette004_to_tip_rack_1000ul::A01"
+                },
+                {
+                  "name": "level",
+                  "value": "L1"
+                },
+                {
+                  "name": "task_id",
+                  "value": "L1.attach"
+                },
+                {
+                  "name": "reset.episode_start",
+                  "value": "HOME"
+                },
+                {
+                  "name": "reset.approach_and_grasp_counted",
+                  "value": "true"
+                },
+                {
+                  "name": "reset.source_object_id",
+                  "value": "Pipette004"
+                },
+                {
+                  "name": "reset.source_slot_id",
+                  "value": "Pipette004::slot"
+                },
+                {
+                  "name": "instance.target_instance",
+                  "value": "Pipette004"
+                },
+                {
+                  "name": "instance.arm",
+                  "value": "right"
+                },
+                {
+                  "name": "instance.source_slot",
+                  "value": "Pipette004::slot"
+                },
+                {
+                  "name": "instance.target_tip_slot",
+                  "value": "tip_rack_1000ul::A01"
+                },
+                {
+                  "name": "instance.destination_instance",
+                  "value": "tip_rack_1000ul::A01"
+                },
+                {
+                  "name": "route_stage_count",
+                  "value": "14"
+                },
+                {
+                  "name": "route_stages",
+                  "value": "rotate_torso(A1 controller, {instance_heading_deg}) → move(physical-right, standby) → wait(physical-right) → move_linear(physical-right, operate) → wait(physical-right) → close_gripper(physical-right) → keep(physical-right) → carry_up(physical-right, height) → keep(physical-right) → carry_upright(physical-right, destination) → wait(physical-right) → carry_down(physical-right, target) → wait(physical-right) → carry_up(physical-right, height)"
+                },
+                {
+                  "name": "draft_status",
+                  "value": "draft_route_only"
+                },
+                {
+                  "name": "physical_validation",
+                  "value": "not_performed"
+                }
+              ]
+            },
+            {
+              "target_instance": "Pipette004",
+              "target_label": "Pipette004_to_tip_rack_200ul::A01",
+              "instance_id": "L11101123",
+              "destination_standby_point": "tip_rack_200ul::A01",
+              "robot": "MaholoRight",
+              "active_arm": "right",
+              "controller": "OSC_POSE / JOINT_POSITION (skill-dependent)",
+              "success": false,
+              "status": "planned",
+              "maturity": "planned",
+              "rules_skill_sequence": [
+                {
+                  "skill": "rotate_torso",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "torso_rotation_arm",
+                  "parameters": [
+                    "arm",
+                    "facing_angle_deg"
+                  ],
+                  "arguments": {
+                    "arm": "A1 controller",
+                    "facing_angle_deg": "{instance_heading_deg}"
+                  },
+                  "aim_phase": "move",
+                  "aim_target_ref": "standby",
+                  "arm": "A1 controller",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "move",
+                  "target_ref": "standby",
+                  "target": "standby",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "standby"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "move_linear",
+                  "target_ref": "operate",
+                  "target": "operate",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "operate"
+                  },
+                  "arm": "physical-right",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "close_gripper",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "height": "height"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_upright",
+                  "target_ref": "destination",
+                  "target": "destination",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "destination"
+                  },
+                  "arm": "physical-right",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_down",
+                  "target_ref": "target",
+                  "target": "target",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "target"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "height": "height"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                }
+              ],
+              "finish_signal": "finish",
+              "prompt": "Grasp Pipette004, carry it upright to tip_rack_200ul::A01, press it onto the tip, and lift it clear with the tip attached.",
+              "prompt_zh": "抓取 Pipette004，直立搬运至 tip_rack_200ul::A01，下压安装吸头，而后提起并保持吸头锁定。",
+              "prompt_ja": "Pipette004を把持し、直立姿勢でtip_rack_200ul::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。",
+              "detailed_prompt": "**Goal** Grasp Pipette004, carry it upright to tip_rack_200ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Steps** Grasp Pipette004, carry it upright to tip_rack_200ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Initial state** The episode starts at HOME. Approach and grasp are part of this instance route. The reset source is Pipette004 in Pipette004::slot.\n**Execution** Grasp Pipette004, carry it upright to tip_rack_200ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Completion and boundary** Use the registered target or interaction pose, grasp profile, joint target, and tolerance; finish only when the declared contact and pose conditions are satisfied.",
+              "detailed_prompt_zh": "**目标** 登记并确认 Pipette004 的协议阶段与最终状态。\n**步骤** 抓取 Pipette004，直立搬运至 tip_rack_200ul::A01，下压安装吸头，而后提起并保持吸头锁定。\n**初始状态** 任务从 HOME 开始；接近与抓取计入本实例流程；源对象 Pipette004 位于 Pipette004::slot。\n**执行** 抓取 Pipette004，直立搬运至 tip_rack_200ul::A01，下压安装吸头，而后提起并保持吸头锁定。\n**完成与边界** 使用已登记的操作点或交互位、抓取姿态、关节目标和容差；仅在声明的接触与位姿条件满足后结束。",
+              "detailed_prompt_ja": "**目的** Pipette004のプロトコル段階と最終状態を登録・確認します。\n**手順** Pipette004を把持し、直立姿勢でtip_rack_200ul::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。\n**開始状態** エピソードはHOMEから開始；接近と把持をこのインスタンスの経路に含める；送出元Pipette004はPipette004::slotに配置済み。\n**実行** 下位レベルの実行結果を登録し、各段階の事実、サンプル識別子、位置、終了条件を順番に確認します。\n**完了条件と境界** 登録済みの操作点または接触点、把持姿勢、関節目標、許容差を使用し、宣言された接触・姿勢条件を満たした時だけ完了とします。",
+              "parameters": [
+                {
+                  "name": "benchmark_instance_key",
+                  "value": "Pipette004_to_tip_rack_200ul::A01"
+                },
+                {
+                  "name": "level",
+                  "value": "L1"
+                },
+                {
+                  "name": "task_id",
+                  "value": "L1.attach"
+                },
+                {
+                  "name": "reset.episode_start",
+                  "value": "HOME"
+                },
+                {
+                  "name": "reset.approach_and_grasp_counted",
+                  "value": "true"
+                },
+                {
+                  "name": "reset.source_object_id",
+                  "value": "Pipette004"
+                },
+                {
+                  "name": "reset.source_slot_id",
+                  "value": "Pipette004::slot"
+                },
+                {
+                  "name": "instance.target_instance",
+                  "value": "Pipette004"
+                },
+                {
+                  "name": "instance.arm",
+                  "value": "right"
+                },
+                {
+                  "name": "instance.source_slot",
+                  "value": "Pipette004::slot"
+                },
+                {
+                  "name": "instance.target_tip_slot",
+                  "value": "tip_rack_200ul::A01"
+                },
+                {
+                  "name": "instance.destination_instance",
+                  "value": "tip_rack_200ul::A01"
+                },
+                {
+                  "name": "route_stage_count",
+                  "value": "14"
+                },
+                {
+                  "name": "route_stages",
+                  "value": "rotate_torso(A1 controller, {instance_heading_deg}) → move(physical-right, standby) → wait(physical-right) → move_linear(physical-right, operate) → wait(physical-right) → close_gripper(physical-right) → keep(physical-right) → carry_up(physical-right, height) → keep(physical-right) → carry_upright(physical-right, destination) → wait(physical-right) → carry_down(physical-right, target) → wait(physical-right) → carry_up(physical-right, height)"
+                },
+                {
+                  "name": "draft_status",
+                  "value": "draft_route_only"
+                },
+                {
+                  "name": "physical_validation",
+                  "value": "not_performed"
+                }
+              ]
+            },
+            {
+              "target_instance": "Pipette004",
+              "target_label": "Pipette004_to_tip_box_200ul::A01",
+              "instance_id": "L11101219",
+              "destination_standby_point": "tip_box_200ul::A01",
+              "robot": "MaholoRight",
+              "active_arm": "right",
+              "controller": "OSC_POSE / JOINT_POSITION (skill-dependent)",
+              "success": false,
+              "status": "planned",
+              "maturity": "planned",
+              "rules_skill_sequence": [
+                {
+                  "skill": "rotate_torso",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "torso_rotation_arm",
+                  "parameters": [
+                    "arm",
+                    "facing_angle_deg"
+                  ],
+                  "arguments": {
+                    "arm": "A1 controller",
+                    "facing_angle_deg": "{instance_heading_deg}"
+                  },
+                  "aim_phase": "move",
+                  "aim_target_ref": "standby",
+                  "arm": "A1 controller",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "move",
+                  "target_ref": "standby",
+                  "target": "standby",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "standby"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "move_linear",
+                  "target_ref": "operate",
+                  "target": "operate",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "operate"
+                  },
+                  "arm": "physical-right",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "close_gripper",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "height": "height"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_upright",
+                  "target_ref": "destination",
+                  "target": "destination",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "destination"
+                  },
+                  "arm": "physical-right",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_down",
+                  "target_ref": "target",
+                  "target": "target",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "target"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "height": "height"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                }
+              ],
+              "finish_signal": "finish",
+              "prompt": "Grasp Pipette004, carry it upright to tip_box_200ul::A01, press it onto the tip, and lift it clear with the tip attached.",
+              "prompt_zh": "抓取 Pipette004，直立搬运至 tip_box_200ul::A01，下压安装吸头，而后提起并保持吸头锁定。",
+              "prompt_ja": "Pipette004を把持し、直立姿勢でtip_box_200ul::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。",
+              "detailed_prompt": "**Goal** Grasp Pipette004, carry it upright to tip_box_200ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Steps** Grasp Pipette004, carry it upright to tip_box_200ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Initial state** The episode starts at HOME. Approach and grasp are part of this instance route. The reset source is Pipette004 in Pipette004::slot.\n**Execution** Grasp Pipette004, carry it upright to tip_box_200ul::A01, press it onto the tip, and lift it clear with the tip attached.\n**Completion and boundary** Use the registered target or interaction pose, grasp profile, joint target, and tolerance; finish only when the declared contact and pose conditions are satisfied.",
+              "detailed_prompt_zh": "**目标** 登记并确认 Pipette004 的协议阶段与最终状态。\n**步骤** 抓取 Pipette004，直立搬运至 tip_box_200ul::A01，下压安装吸头，而后提起并保持吸头锁定。\n**初始状态** 任务从 HOME 开始；接近与抓取计入本实例流程；源对象 Pipette004 位于 Pipette004::slot。\n**执行** 抓取 Pipette004，直立搬运至 tip_box_200ul::A01，下压安装吸头，而后提起并保持吸头锁定。\n**完成与边界** 使用已登记的操作点或交互位、抓取姿态、关节目标和容差；仅在声明的接触与位姿条件满足后结束。",
+              "detailed_prompt_ja": "**目的** Pipette004のプロトコル段階と最終状態を登録・確認します。\n**手順** Pipette004を把持し、直立姿勢でtip_box_200ul::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。\n**開始状態** エピソードはHOMEから開始；接近と把持をこのインスタンスの経路に含める；送出元Pipette004はPipette004::slotに配置済み。\n**実行** 下位レベルの実行結果を登録し、各段階の事実、サンプル識別子、位置、終了条件を順番に確認します。\n**完了条件と境界** 登録済みの操作点または接触点、把持姿勢、関節目標、許容差を使用し、宣言された接触・姿勢条件を満たした時だけ完了とします。",
+              "parameters": [
+                {
+                  "name": "benchmark_instance_key",
+                  "value": "Pipette004_to_tip_box_200ul::A01"
+                },
+                {
+                  "name": "level",
+                  "value": "L1"
+                },
+                {
+                  "name": "task_id",
+                  "value": "L1.attach"
+                },
+                {
+                  "name": "reset.episode_start",
+                  "value": "HOME"
+                },
+                {
+                  "name": "reset.approach_and_grasp_counted",
+                  "value": "true"
+                },
+                {
+                  "name": "reset.source_object_id",
+                  "value": "Pipette004"
+                },
+                {
+                  "name": "reset.source_slot_id",
+                  "value": "Pipette004::slot"
+                },
+                {
+                  "name": "instance.target_instance",
+                  "value": "Pipette004"
+                },
+                {
+                  "name": "instance.arm",
+                  "value": "right"
+                },
+                {
+                  "name": "instance.source_slot",
+                  "value": "Pipette004::slot"
+                },
+                {
+                  "name": "instance.target_tip_slot",
+                  "value": "tip_box_200ul::A01"
+                },
+                {
+                  "name": "instance.destination_instance",
+                  "value": "tip_box_200ul::A01"
+                },
+                {
+                  "name": "route_stage_count",
+                  "value": "14"
+                },
+                {
+                  "name": "route_stages",
+                  "value": "rotate_torso(A1 controller, {instance_heading_deg}) → move(physical-right, standby) → wait(physical-right) → move_linear(physical-right, operate) → wait(physical-right) → close_gripper(physical-right) → keep(physical-right) → carry_up(physical-right, height) → keep(physical-right) → carry_upright(physical-right, destination) → wait(physical-right) → carry_down(physical-right, target) → wait(physical-right) → carry_up(physical-right, height)"
+                },
+                {
+                  "name": "draft_status",
+                  "value": "draft_route_only"
+                },
+                {
+                  "name": "physical_validation",
+                  "value": "not_performed"
+                }
+              ]
+            },
+            {
+              "target_instance": "Pipette004",
+              "target_label": "Pipette004_to_tip_box_5ml::A01",
+              "instance_id": "L11101315",
+              "destination_standby_point": "tip_box_5ml::A01",
+              "robot": "MaholoRight",
+              "active_arm": "right",
+              "controller": "OSC_POSE / JOINT_POSITION (skill-dependent)",
+              "success": false,
+              "status": "planned",
+              "maturity": "planned",
+              "rules_skill_sequence": [
+                {
+                  "skill": "rotate_torso",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "torso_rotation_arm",
+                  "parameters": [
+                    "arm",
+                    "facing_angle_deg"
+                  ],
+                  "arguments": {
+                    "arm": "A1 controller",
+                    "facing_angle_deg": "{instance_heading_deg}"
+                  },
+                  "aim_phase": "move",
+                  "aim_target_ref": "standby",
+                  "arm": "A1 controller",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "move",
+                  "target_ref": "standby",
+                  "target": "standby",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "standby"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "move_linear",
+                  "target_ref": "operate",
+                  "target": "operate",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "operate"
+                  },
+                  "arm": "physical-right",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "close_gripper",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "height": "height"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "keep",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_upright",
+                  "target_ref": "destination",
+                  "target": "destination",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "destination"
+                  },
+                  "arm": "physical-right",
+                  "controller": "JOINT_POSITION/absolute"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_down",
+                  "target_ref": "target",
+                  "target": "target",
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "target"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "target": "target"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "wait",
+                  "target_ref": null,
+                  "target": null,
+                  "duration_s": 0.5,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                },
+                {
+                  "skill": "carry_up",
+                  "target_ref": null,
+                  "target": null,
+                  "arm_role": "active_arm",
+                  "parameters": [
+                    "arm",
+                    "height"
+                  ],
+                  "arguments": {
+                    "arm": "physical-right",
+                    "height": "height"
+                  },
+                  "arm": "physical-right",
+                  "controller": "OSC_POSE"
+                }
+              ],
+              "finish_signal": "finish",
+              "prompt": "Grasp Pipette004, carry it upright to tip_box_5ml::A01, press it onto the tip, and lift it clear with the tip attached.",
+              "prompt_zh": "抓取 Pipette004，直立搬运至 tip_box_5ml::A01，下压安装吸头，而后提起并保持吸头锁定。",
+              "prompt_ja": "Pipette004を把持し、直立姿勢でtip_box_5ml::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。",
+              "detailed_prompt": "**Goal** Grasp Pipette004, carry it upright to tip_box_5ml::A01, press it onto the tip, and lift it clear with the tip attached.\n**Steps** Grasp Pipette004, carry it upright to tip_box_5ml::A01, press it onto the tip, and lift it clear with the tip attached.\n**Initial state** The episode starts at HOME. Approach and grasp are part of this instance route. The reset source is Pipette004 in Pipette004::slot.\n**Execution** Grasp Pipette004, carry it upright to tip_box_5ml::A01, press it onto the tip, and lift it clear with the tip attached.\n**Completion and boundary** Use the registered target or interaction pose, grasp profile, joint target, and tolerance; finish only when the declared contact and pose conditions are satisfied.",
+              "detailed_prompt_zh": "**目标** 登记并确认 Pipette004 的协议阶段与最终状态。\n**步骤** 抓取 Pipette004，直立搬运至 tip_box_5ml::A01，下压安装吸头，而后提起并保持吸头锁定。\n**初始状态** 任务从 HOME 开始；接近与抓取计入本实例流程；源对象 Pipette004 位于 Pipette004::slot。\n**执行** 抓取 Pipette004，直立搬运至 tip_box_5ml::A01，下压安装吸头，而后提起并保持吸头锁定。\n**完成与边界** 使用已登记的操作点或交互位、抓取姿态、关节目标和容差；仅在声明的接触与位姿条件满足后结束。",
+              "detailed_prompt_ja": "**目的** Pipette004のプロトコル段階と最終状態を登録・確認します。\n**手順** Pipette004を把持し、直立姿勢でtip_box_5ml::A01へ搬送します。チップに押し込んで装着し、保持したままラックから持ち上げます。\n**開始状態** エピソードはHOMEから開始；接近と把持をこのインスタンスの経路に含める；送出元Pipette004はPipette004::slotに配置済み。\n**実行** 下位レベルの実行結果を登録し、各段階の事実、サンプル識別子、位置、終了条件を順番に確認します。\n**完了条件と境界** 登録済みの操作点または接触点、把持姿勢、関節目標、許容差を使用し、宣言された接触・姿勢条件を満たした時だけ完了とします。",
+              "parameters": [
+                {
+                  "name": "benchmark_instance_key",
+                  "value": "Pipette004_to_tip_box_5ml::A01"
+                },
+                {
+                  "name": "level",
+                  "value": "L1"
+                },
+                {
+                  "name": "task_id",
+                  "value": "L1.attach"
+                },
+                {
+                  "name": "reset.episode_start",
+                  "value": "HOME"
+                },
+                {
+                  "name": "reset.approach_and_grasp_counted",
+                  "value": "true"
+                },
+                {
+                  "name": "reset.source_object_id",
+                  "value": "Pipette004"
+                },
+                {
+                  "name": "reset.source_slot_id",
+                  "value": "Pipette004::slot"
+                },
+                {
+                  "name": "instance.target_instance",
+                  "value": "Pipette004"
+                },
+                {
+                  "name": "instance.arm",
+                  "value": "right"
+                },
+                {
+                  "name": "instance.source_slot",
+                  "value": "Pipette004::slot"
+                },
+                {
+                  "name": "instance.target_tip_slot",
+                  "value": "tip_box_5ml::A01"
+                },
+                {
+                  "name": "instance.destination_instance",
+                  "value": "tip_box_5ml::A01"
+                },
+                {
+                  "name": "route_stage_count",
+                  "value": "14"
+                },
+                {
+                  "name": "route_stages",
+                  "value": "rotate_torso(A1 controller, {instance_heading_deg}) → move(physical-right, standby) → wait(physical-right) → move_linear(physical-right, operate) → wait(physical-right) → close_gripper(physical-right) → keep(physical-right) → carry_up(physical-right, height) → keep(physical-right) → carry_upright(physical-right, destination) → wait(physical-right) → carry_down(physical-right, target) → wait(physical-right) → carry_up(physical-right, height)"
+                },
+                {
+                  "name": "draft_status",
+                  "value": "draft_route_only"
+                },
+                {
+                  "name": "physical_validation",
+                  "value": "not_performed"
                 }
               ]
             }

@@ -599,6 +599,78 @@
               ]
             }
           ]
+        },
+        {
+          "task_id": "L1.attach",
+          "arm_modes": [
+            "single"
+          ],
+          "variants": [
+            {
+              "id": "default",
+              "arm_modes": [
+                "single"
+              ],
+              "stages": [
+                {
+                  "stage_id": "rotate_torso",
+                  "arm": "A1 controller",
+                  "kind": "primitive",
+                  "call": "rotate_torso({instance_heading_deg})",
+                  "task_id": null
+                },
+                {
+                  "stage_id": "move",
+                  "arm": "physical-left",
+                  "kind": "primitive",
+                  "call": "move({target})",
+                  "task_id": null
+                },
+                {
+                  "stage_id": "move_linear",
+                  "arm": "physical-left",
+                  "kind": "primitive",
+                  "call": "move_linear({target})",
+                  "task_id": null
+                },
+                {
+                  "stage_id": "close_gripper",
+                  "arm": "physical-left",
+                  "kind": "primitive",
+                  "call": "close_gripper()",
+                  "task_id": null
+                },
+                {
+                  "stage_id": "carry_up",
+                  "arm": "physical-left",
+                  "kind": "primitive",
+                  "call": "carry_up({height})",
+                  "task_id": null
+                },
+                {
+                  "stage_id": "carry_upright",
+                  "arm": "physical-left",
+                  "kind": "primitive",
+                  "call": "carry_upright({destination})",
+                  "task_id": null
+                },
+                {
+                  "stage_id": "carry_down",
+                  "arm": "physical-left",
+                  "kind": "primitive",
+                  "call": "carry_down({destination})",
+                  "task_id": null
+                },
+                {
+                  "stage_id": "carry_up",
+                  "arm": "physical-left",
+                  "kind": "primitive",
+                  "call": "carry_up({height})",
+                  "task_id": null
+                }
+              ]
+            }
+          ]
         }
       ]
     },
